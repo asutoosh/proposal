@@ -1,0 +1,48 @@
+{
+ "slug": "vsl-editor",
+ "for": "Experienced VSL Video Editor",
+ "title": "Direct response video, from footage to finished cut.",
+ "intro": "Here are five finished ads, a recording of how I work, and straight answers about long videos and your reference.",
+ "ads": [
+  "what-dates",
+  "i-object",
+  "karwa-chauth",
+  "squeeze-of-lime",
+  "skincare-ugc"
+ ],
+ "more": [
+  "kissing-dad",
+  "play-button",
+  "things-i-say",
+  "interview-rush",
+  "how-much",
+  "jhumka",
+  "birthday-1158"
+ ],
+ "answers": [
+  [
+   "Have you edited a 40 minute VSL?",
+   "Not yet. My longest finished ad is about 70 seconds. In 2025 I made 2 hour story videos for a YouTube client, with script, voice and edit. Here is [a finance explainer, 8:17](https://www.youtube.com/watch?v=4MVlmsQWowc)."
+  ],
+  [
+   "What would you take from the reference?",
+   "The podcast setup, B-roll over the talking head, small boxed captions, warm light leaks between parts, name titles, big number cards, drawn scenes for the story parts, and the full screen button call near the end."
+  ],
+  [
+   "Are these client ads?",
+   "No. They are for my own app, my own shop, or brands I invented as samples. The family drama is the one I have ad results for."
+  ],
+  [
+   "Which tools do you use?",
+   "Premiere Pro, CapCut and my own Python and FFmpeg scripts for the edit. Google Flow, Muse, GPT Image and ElevenLabs for AI B-roll and voice. I am also familiar with the Higgsfield MCP, the fal API and Midjourney."
+  ],
+  [
+   "How do revisions work?",
+   "The video is split into numbered parts. You tell me which part is wrong and only that part changes."
+  ]
+ ],
+ "next": [
+  "Send me the first five minutes of footage.",
+  "You see that part finished first, so you can judge the style before I edit the rest."
+ ]
+}

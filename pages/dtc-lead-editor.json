@@ -1,0 +1,48 @@
+{
+ "slug": "dtc-lead-editor",
+ "for": "AI Lead Video Editor, DTC ads",
+ "title": "Ten AI ads, sorted by format.",
+ "intro": "Organic UGC first, then drama, song, 3D and stop motion. There is also a recording of my system making an ad.",
+ "ads": [
+  "what-dates",
+  "i-object",
+  "send-it-to-reco",
+  "how-much",
+  "karwa-chauth"
+ ],
+ "show_all": false,
+ "more_title": "The other five",
+ "more": [
+  "sorry-for-that-reel",
+  "interview-rush",
+  "play-button",
+  "kissing-dad-telenovela",
+  "nobody-move"
+ ],
+ "answers": [
+  [
+   "Do you have performance numbers?",
+   "Yes, two. The family drama ad ran on Meta for my own shop and got 6.46% link CTR in a small test. Two reels with my AI creator reached 302K and 210K views on Instagram without ads."
+  ],
+  [
+   "Are these client ads?",
+   "No. They are for my own app, my own shop, or brands I invented as samples. The family drama is the one I have ad results for."
+  ],
+  [
+   "Can you work 11 PM to 8 AM EST?",
+   "Yes. That is 9:30 AM to 6:30 PM for me in Delhi."
+  ],
+  [
+   "Which AI tools do you know?",
+   "I work mostly in Google Flow, Muse, GPT Image and ElevenLabs, and I run everything with Claude Code and Codex. I am also familiar with the Higgsfield MCP, Kling, Seedance, the fal API and Midjourney, and I try new models as they launch. For editing I use Premiere Pro, CapCut and my own FFmpeg scripts."
+  ],
+  [
+   "How do you keep the cost down?",
+   "I approve still pictures before any video is made. If one shot is wrong, only that shot is made again."
+  ]
+ ],
+ "next": [
+  "Send me one product and one script you know works.",
+  "You get the finished ad, plus a recording of the system making it. Tell me which format you need first."
+ ]
+}
