@@ -12,7 +12,7 @@ h2+p{margin-top:.9rem;max-width:58ch;color:var(--muted)}
 .btn:hover{background:var(--accent)}.txt{font-weight:600;text-underline-offset:.25em;min-height:3rem;display:inline-flex;align-items:center}.txt:hover{color:var(--accent)}
 /* opening */
 .open{padding-block:clamp(1.25rem,3vw,2.25rem) clamp(3rem,6vw,5rem);display:grid;grid-template-columns:minmax(0,1fr) auto 15.5rem;gap:clamp(1.5rem,3vw,2.75rem);align-items:center}
-.who{display:flex;align-items:center;gap:.75rem;font-weight:600}.who img{width:2.75rem;height:2.75rem;border-radius:50%;object-fit:cover}.who span{display:block;font-weight:400;color:var(--muted);font-size:.9375rem;line-height:1.35}
+.who{display:flex;align-items:center;gap:.75rem;font-weight:600;text-decoration:none;width:fit-content}a.who:hover{color:var(--accent)}.who img{width:2.75rem;height:2.75rem;border-radius:50%;object-fit:cover}.who span{display:block;font-weight:400;color:var(--muted);font-size:.9375rem;line-height:1.35}
 h1{font:400 clamp(3rem,5.6vw,5.1rem)/.98 var(--name);letter-spacing:-.015em;margin-top:1.75rem;text-wrap:balance}
 .open .lead{margin-top:1.25rem;max-width:40ch;color:var(--muted)}.acts{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:1.75rem}
 .stage{position:relative;height:min(78vh,43rem);min-height:30rem;aspect-ratio:9/16;border-radius:.75rem;overflow:hidden;background:#111}
