@@ -1,0 +1,158 @@
+{
+ "i-object": {
+  "title": "I Object",
+  "kind": "Drama",
+  "len": "0:58",
+  "line": "An ex-wife stops a wedding, and the terrible secret is that he snores. One cast, one church, voices made with the picture.",
+  "truth": "Spec ad. I invented the brand, Hushly nasal strips."
+ },
+ "kissing-dad": {
+  "title": "Who's Kissing Dad?",
+  "kind": "Drama",
+  "len": "0:55",
+  "line": "A daughter finds lipstick on her divorced father and calls her mother for help. The phone rings in the pantry.",
+  "truth": "Spec ad. I invented the brand, Kept lipstick."
+ },
+ "kissing-dad-telenovela": {
+  "title": "Who's Kissing Dad? (telenovela)",
+  "kind": "Drama",
+  "len": "0:33",
+  "line": "The same story as a loud 1990s telenovela, moved to the wedding day.",
+  "truth": "Spec ad. I invented the brand, Kept lipstick."
+ },
+ "what-dates": {
+  "title": "What Dates?",
+  "kind": "UGC",
+  "len": "0:21",
+  "line": "Her sister thinks a saved cafe is a trip. An AI creator talks to camera, then shows the app.",
+  "truth": "Made for my own app's Instagram bot, @reco.save."
+ },
+ "sorry-for-that-reel": {
+  "title": "Sorry for That Reel",
+  "kind": "UGC",
+  "len": "0:19",
+  "line": "An apology for sending reels at 2 a.m.",
+  "truth": "Made for my own app's Instagram bot, @reco.save."
+ },
+ "things-i-say": {
+  "title": "Things I Say",
+  "kind": "UGC",
+  "len": "0:21",
+  "line": "A comedy list of promises she makes every time she saves a reel.",
+  "truth": "Made for my own app's Instagram bot, @reco.save."
+ },
+ "play-button": {
+  "title": "The Play Button",
+  "kind": "UGC",
+  "len": "0:24",
+  "line": "A calm how-to: keep the steps from a tutorial without screenshots.",
+  "truth": "Made for my own app's Instagram bot, @reco.save."
+ },
+ "interview-rush": {
+  "title": "Interview Rush",
+  "kind": "UGC",
+  "len": "0:23",
+  "line": "A panicked walking vlog on the way to a job interview. The face holds for the whole walk.",
+  "truth": "Made for my own app."
+ },
+ "night-rooftop": {
+  "title": "Night Rooftop",
+  "kind": "UGC",
+  "len": "0:23",
+  "line": "A quiet confession on a dark roof, city lights behind.",
+  "truth": "Made for my own app."
+ },
+ "skincare-ugc": {
+  "title": "Serum, Talking Head",
+  "kind": "Skincare",
+  "len": "0:08",
+  "line": "An AI creator shows a serum bottle in a bright flat.",
+  "truth": "Sample with an unbranded bottle.",
+  "wide": 1
+ },
+ "handbag-unboxing": {
+  "title": "Handbag Unboxing",
+  "kind": "Product",
+  "len": "0:12",
+  "line": "Built from one product photo: the shopping bag, the handbag, the close-ups.",
+  "truth": "My own sample. It was not made for the brand."
+ },
+ "jhumka": {
+  "title": "Gold Jhumkas",
+  "kind": "Product",
+  "len": "0:32",
+  "line": "A creator opens the box and tries the earrings on, with macro shots.",
+  "truth": "Sample."
+ },
+ "street-interview": {
+  "title": "Street Interview",
+  "kind": "UGC",
+  "len": "0:11",
+  "line": "Two people, one microphone, bold captions.",
+  "truth": "Sample."
+ },
+ "how-much": {
+  "title": "How Much?",
+  "kind": "3D animated",
+  "len": "0:41",
+  "line": "A smooth salesman, a customer and a sloth on a scooter. A 3D dialogue comedy.",
+  "truth": "Made for my own app."
+ },
+ "just-the-fringe": {
+  "title": "Just the Fringe",
+  "kind": "3D animated",
+  "len": "0:42",
+  "line": "A sheep in a barber's chair who only wanted a trim.",
+  "truth": "Made for my own app."
+ },
+ "dont-tap-save": {
+  "title": "Don't Tap Save",
+  "kind": "3D animated",
+  "len": "0:30",
+  "line": "A plush sloth on a growing pile of saved reels.",
+  "truth": "Made for my own app's Instagram bot, @reco.save."
+ },
+ "nobody-move": {
+  "title": "Nobody Move",
+  "kind": "Stop motion look",
+  "len": "0:38",
+  "line": "A wooden pear tries to take a family photo of fruit.",
+  "truth": "Made for my own app."
+ },
+ "saturday-me": {
+  "title": "Saturday Me",
+  "kind": "Stop motion look",
+  "len": "0:38",
+  "line": "A thread spool puppet asks who she keeps saving hobbies for.",
+  "truth": "Made for my own app."
+ },
+ "send-it-to-reco": {
+  "title": "Send It to Reco",
+  "kind": "Singing",
+  "len": "0:25",
+  "line": "A sloth drums on kitchen pots and sings the recipe. Original AI song.",
+  "truth": "Made for my own app's Instagram bot, @reco.save."
+ },
+ "karwa-chauth": {
+  "title": "The Mother-in-Law's Sorry",
+  "kind": "Family drama",
+  "len": "0:35",
+  "line": "A husband in Dubai, a festival at home and a mother-in-law who changes her mind. In Hinglish.",
+  "truth": "Ran on Meta for my own shop, GiftFeels: 6.46% link CTR in a small test."
+ },
+ "birthday-1158": {
+  "title": "11:58",
+  "kind": "Family drama",
+  "len": "0:34",
+  "line": "It is 11:58. Will he forget her birthday? In Hinglish.",
+  "truth": "Ran on Meta for my own shop, GiftFeels."
+ },
+ "squeeze-of-lime": {
+  "title": "A Squeeze of Lime",
+  "kind": "Motion design",
+  "len": "1:00",
+  "line": "An app film made in code: type, screens and sound.",
+  "truth": "Made for my own app.",
+  "wide": 1
+ }
+}

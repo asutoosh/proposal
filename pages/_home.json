@@ -1,0 +1,41 @@
+{
+ "slug": "",
+ "for": "",
+ "title": "AI video ads, from script to finished cut.",
+ "intro": "Finished ads in different styles, a recording of my system making one, and the files that run it.",
+ "ads": [
+  "i-object",
+  "what-dates",
+  "how-much",
+  "send-it-to-reco",
+  "karwa-chauth"
+ ],
+ "more": [
+  "skincare-ugc",
+  "kissing-dad-telenovela",
+  "interview-rush",
+  "nobody-move",
+  "sorry-for-that-reel",
+  "just-the-fringe",
+  "jhumka"
+ ],
+ "answers": [
+  [
+   "Are these client ads?",
+   "No. They are for my own app, my own shop, or brands I invented as samples. The family drama is the one I have ad results for."
+  ],
+  [
+   "What is your longest ad?",
+   "About 70 seconds. I have not finished a longer one yet."
+  ],
+  [
+   "How do revisions work?",
+   "Every ad is a shot list. You tell me which shot is wrong, that shot is made again, and the ad is rendered again."
+  ]
+ ],
+ "next": [
+  "Send me one script you already know works.",
+  "You get the finished ad, plus a recording of the system making it."
+ ],
+ "more_title": "More ads"
+}

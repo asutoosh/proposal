@@ -1,0 +1,151 @@
+{
+ "steps": [
+  [
+   "Study an ad that already works",
+   "Claude Code goes through it frame by frame, using my skill files",
+   0
+  ],
+  [
+   "Write the script and the shot list",
+   "Claude Code",
+   0
+  ],
+  [
+   "Approve the storyboard",
+   "Me",
+   1
+  ],
+  [
+   "Characters and a first frame for every shot",
+   "GPT Image",
+   0
+  ],
+  [
+   "Video, with the voices in it",
+   "Google Flow and Muse",
+   0
+  ],
+  [
+   "Voiceover and voice matching",
+   "ElevenLabs",
+   0
+  ],
+  [
+   "Pick the takes",
+   "Me",
+   1
+  ],
+  [
+   "Captions, music, edit, export",
+   "My Python and FFmpeg scripts",
+   0
+  ],
+  [
+   "Check every spoken word against the script",
+   "Whisper",
+   0
+  ],
+  [
+   "Watch the finished ad before you see it",
+   "Me",
+   1
+  ]
+ ],
+ "skills": [
+  [
+   "Ads",
+   "Drama, UGC, 3D, stop motion look, singing, product and motion design ads in 9:16"
+  ],
+  [
+   "Making them",
+   "Google Flow, Muse, GPT Image, ElevenLabs, Whisper"
+  ],
+  [
+   "Automating them",
+   "Claude Code with my own skill files, Python, FFmpeg"
+  ],
+  [
+   "Running them",
+   "Meta ads, comment-to-DM funnels, creative testing"
+  ]
+ ],
+ "reviews": [
+  [
+   "He was persistent and creative in finding solutions that don't technically \"exist yet\". This is the kind of freelancer I loved working with: a \"Can Do\" attitude. He was also very responsive and worked quickly.",
+   "Kurtis S., after an AI voice job"
+  ],
+  [
+   "Very professional work, delivered on time. He spent the time to understand our goals and then promptly started offering value!",
+   "Andrew S., after an AI voice job"
+  ]
+ ],
+ "about": [
+  "I'm Asutosh, from Delhi. I have made AI video since June 2025 and AI ads since August 2026, for my own app and my own online shop.",
+  "I also build the tools. The system that makes these ads is mine, from the skill files to the script that captions and exports the final cut."
+ ],
+ "upwork": "https://www.upwork.com/freelancers/~018c86a1e163d35ee2",
+ "shots": [
+  [
+   "p01b",
+   "If anyone objects, speak now.",
+   0
+  ],
+  [
+   "p03b",
+   "Dana?",
+   7.3
+  ],
+  [
+   "p07",
+   "Honey, I came for you!",
+   14.7
+  ],
+  [
+   "o11b",
+   "I snore.",
+   27.3
+  ],
+  [
+   "p12c",
+   "That's it?",
+   29.2
+  ],
+  [
+   "p13",
+   "It's bad.",
+   31.4
+  ],
+  [
+   "p14",
+   "One across the nose.",
+   36.9
+  ],
+  [
+   "p19b",
+   "You got one for Harold?",
+   51.4
+  ]
+ ],
+ "chapters": [
+  [
+   30,
+   "Claude studies a winning ad frame by frame"
+  ],
+  [
+   70,
+   "The ad it made, start to finish"
+  ],
+  [
+   146,
+   "Reels from my own shop's Instagram"
+  ],
+  [
+   200,
+   "The 400+ ads I collected for one job"
+  ],
+  [
+   231,
+   "The tools I use, and where each one is weak"
+  ]
+ ]
+}
