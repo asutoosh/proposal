@@ -1,0 +1,49 @@
+{
+ "slug": "ugc-pixar-ads",
+ "for": "Creative strategist and AI video creator",
+ "title": "AI UGC and Pixar animation, from idea to final cut.",
+ "intro": "One AI UGC ad and one Pixar-style ad first, as you asked. More of both styles are below, with a recording of how I work.",
+ "ads": [
+  "interview-rush",
+  "karwa-chauth",
+  "how-much",
+  "what-dates",
+  "dont-tap-save"
+ ],
+ "more_title": "More UGC and 3D ads",
+ "more": [
+  "birthday-1158",
+  "just-the-fringe",
+  "play-button",
+  "send-it-to-reco",
+  "night-rooftop",
+  "sorry-for-that-reel",
+  "both-came-in"
+ ],
+ "answers": [
+  [
+   "Interview Rush: the goal and my part",
+   "To get people to message my app's Instagram account. I studied a UGC format that was already working and took the ad from the script to the final cut. Video and voice are Muse Video 2, and Claude Code helped with the script. It has not run as a paid ad yet."
+  ],
+  [
+   "The Mother-in-Law's Sorry: the goal and my part",
+   "Sales for my own shop, GiftFeels. I handled the story, characters, scenes, voices, edit and Meta campaign, with Nano Banana, GPT Image and Google Flow. The phone screens are a real recording of the product. It reached a 6.46% link click rate on Meta, the best of all my ads, in a small test."
+  ],
+  [
+   "What did running those ads teach you?",
+   "The ad with the most drama got the most clicks. About 75% of viewers left before 10 seconds, so I now work on the opening first and test several of them on the same ad."
+  ],
+  [
+   "How do you keep characters, voices and products the same?",
+   "I make the characters first and use the same reference pictures in every scene. The product comes from your real photos. Then I check every spoken word against the script, so the text on screen matches the voice."
+  ],
+  [
+   "Is any of this client work?",
+   "No. These ads are for my own app, my own shop, or brands I invented as samples."
+  ]
+ ],
+ "next": [
+  "Start with one test ad.",
+  "You choose the style. You see the script and the storyboard before I generate anything."
+ ]
+}
