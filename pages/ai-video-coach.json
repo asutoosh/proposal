@@ -1,0 +1,49 @@
+{
+ "slug": "ai-video-coach",
+ "for": "AI video creator and workflow coach",
+ "title": "Short videos, and the workflow behind them.",
+ "intro": "A story and short social pieces first, a launch film further down, and a recording of my system making a video step by step.",
+ "ads": [
+  "both-came-in",
+  "what-dates",
+  "send-it-to-reco",
+  "play-button",
+  "i-object"
+ ],
+ "more_title": "The launch film, and more social pieces",
+ "more": [
+  "squeeze-of-lime",
+  "interview-rush",
+  "saturday-me",
+  "nobody-move",
+  "how-much",
+  "sorry-for-that-reel",
+  "karwa-chauth"
+ ],
+ "answers": [
+  [
+   "Is any of this client work?",
+   "No. It is for my own app, my own shop, or brands I invented as samples. I have not made a hospitality launch yet. The launch film here is for an app."
+  ],
+  [
+   "What does your own content workflow do?",
+   "It turns saved references and last week's results into next week's posts. Claude Code drafts the ideas, GPT Image makes the pictures, and my Python and FFmpeg scripts build each post in the right size. Everything waits on one calendar page. The week of 4 January has 83 posts for 8 platforms."
+  ],
+  [
+   "What did the results change?",
+   "Three posts in one list series brought 141,000 Instagram views, 86% of all our reel views. So we make more of that series, and fewer posts that are only about the app."
+  ],
+  [
+   "How do you teach it?",
+   "First I make a post while you watch. Then you do the steps and I guide you. Then you make one alone and I critique it. You keep the recordings, the editable files, the templates and a short guide."
+  ],
+  [
+   "Which AI tools do you know?",
+   "I work mostly in Google Flow, Muse, GPT Image and ElevenLabs, and I run everything with Claude Code and Codex. I am also familiar with the Higgsfield MCP, Kling, Seedance, the fal API and Midjourney, and I try new models as they launch. For editing I use Premiere Pro, CapCut and my own FFmpeg scripts."
+  ]
+ ],
+ "next": [
+  "Start with one short video and two openings.",
+  "You get both versions, then a live walkthrough of every step on a screen share."
+ ]
+}
