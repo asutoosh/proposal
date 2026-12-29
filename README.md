@@ -17,4 +17,4 @@ python build.py my-new-page
 git add -A && git commit -m "New page" && git push
 ```
 
-The page is then at `https://asutoosh.github.io/proposal/my-new-page/`.
+The page is then at `https://asutosh.cv/proposal/my-new-page/`.
