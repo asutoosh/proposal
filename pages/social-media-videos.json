@@ -1,0 +1,49 @@
+{
+ "slug": "social-media-videos",
+ "for": "AI video for social media",
+ "title": "Short videos people stop for.",
+ "intro": "A singing reel, a walking vlog, a comedy, a drama and a talking creator. Each one is a different way to show somebody's talent in under a minute.",
+ "ads": [
+  "send-it-to-reco",
+  "interview-rush",
+  "two-million-years",
+  "things-i-say",
+  "both-came-in"
+ ],
+ "more_title": "More short videos",
+ "more": [
+  "not-my-son",
+  "what-dates",
+  "all-rise",
+  "night-rooftop",
+  "just-the-fringe",
+  "i-was-folded",
+  "squeeze-of-lime"
+ ],
+ "answers": [
+  [
+   "How do you make a video stand out?",
+   "I start with the best moment. If you sing, the first thing people hear is your voice, not a greeting. Then I make two or three openings for the same video and we keep the strongest one."
+  ],
+  [
+   "Will it still be me?",
+   "Yes. Your talent should be real footage of you. I use AI for the scenes, backgrounds and effects around you, so people see what you can really do."
+  ],
+  [
+   "Do you have results on social media?",
+   "Three posts in one list series brought 141,000 Instagram views for my own app. So when one format works, I make more of it instead of starting over."
+  ],
+  [
+   "Is any of this client work?",
+   "No. These are for my own apps, my own shop, or samples I made on my own."
+  ],
+  [
+   "Which tools do you use?",
+   "Google Flow, Muse, GPT Image and ElevenLabs, with Claude Code to run the work. I am also familiar with the Higgsfield MCP, Kling, Seedance, the fal API and Midjourney. I edit in Premiere Pro, CapCut and my own FFmpeg scripts."
+  ]
+ ],
+ "next": [
+  "Start with one video.",
+  "Send me your idea and a few clips of you. You pick the opening before I make the rest."
+ ]
+}
